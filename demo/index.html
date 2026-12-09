@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyClick — Live Demonstration</title>
+    <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <div class="logo">E</div>
+                <div>
+                    <h2>EasyClick</h2>
+                    <p>Every click counts.</p>
+                </div>
+            </div>
+            <span class="tag">LIVE DEMONSTRATION</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="eyebrow">ACCESSIBILITY WITHOUT COMPROMISE</span>
+            <h1>Small buttons.<br><span>Big difference.</span></h1>
+            <p>
+                Discover how EasyClick makes everyday browsing
+                more accessible for people who struggle with
+                precise mouse movements.
+            </p>
+        </section>
+
+        <div class="steps">
+            <div class="step active" id="step1">
+                <span>01</span>
+                <strong>Baseline test</strong>
+            </div>
+            <div class="step" id="step2">
+                <span>02</span>
+                <strong>Assisted test</strong>
+            </div>
+            <div class="step" id="step3">
+                <span>03</span>
+                <strong>Compare results</strong>
+            </div>
+        </div>
+
+        <section class="card" id="testCard">
+
+            <div class="test-heading">
+                <div>
+                    <span class="eyebrow" id="testLabel">TEST 01</span>
+                    <h2 id="testTitle">Without EasyClick</h2>
+                    <p id="instructions">
+                        Disable EasyClick using the extension popup.
+                        Then start the challenge.
+                    </p>
+                </div>
+                <span class="mode" id="modeLabel">UNASSISTED</span>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <span>Targets completed</span>
+                    <strong id="completed">0/6</strong>
+                </div>
+                <div class="stat">
+                    <span>Missed clicks</span>
+                    <strong id="missed">0</strong>
+                </div>
+                <div class="stat">
+                    <span>Elapsed time</span>
+                    <strong id="timer">0.0s</strong>
+                </div>
+                <div class="stat">
+                    <span>Selection rate</span>
+                    <strong id="accuracy">—</strong>
+                </div>
+            </div>
+
+            <div class="arena" id="arena">
+                <div class="placeholder">
+                    <h3>Ready when you are.</h3>
+                    <p>Start the challenge to reveal the targets.</p>
+                </div>
+            </div>
+
+            <p class="test-status" id="testStatus" role="status"></p>
+
+            <div class="actions">
+                <button class="primary-button" id="startTest">
+                    Start baseline test
+                </button>
+                <button class="secondary-button" id="nextTest" hidden>
+                    Continue to assisted test
+                </button>
+            </div>
+
+        </section>
+
+        <section class="card" id="resultsCard" hidden>
+            <span class="eyebrow">YOUR RESULTS</span>
+            <h2>The EasyClick difference.</h2>
+            <p class="muted">
+                Compare your recorded performance across both tests.
+            </p>
+
+            <div class="results-grid">
+                <div class="result-summary">
+                    <span>Completion time</span>
+                    <strong id="timeImprovement">—</strong>
+                </div>
+                <div class="result-summary">
+                    <span>Missed clicks</span>
+                    <strong id="missImprovement">—</strong>
+                </div>
+                <div class="result-summary">
+                    <span>Selection rate change</span>
+                    <strong id="accuracyImprovement">—</strong>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Without EasyClick</th>
+                            <th>With EasyClick</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsBody"></tbody>
+                </table>
+            </div>
+
+            <p class="note">
+                Results reflect this session only. Familiarity with the
+                challenge may influence the second test. Extension mode
+                is selected manually and is not independently verified.
+            </p>
+
+            <button class="primary-button" id="restart">
+                Run another comparison
+            </button>
+        </section>
+
+        <section class="features">
+            <article>
+                <span class="eyebrow">01 / PRECISION</span>
+                <h3>More forgiving clicks</h3>
+                <p>Extended click areas reduce the need for exact positioning.</p>
+            </article>
+            <article>
+                <span class="eyebrow">02 / CONFIDENCE</span>
+                <h3>Visual feedback</h3>
+                <p>Target highlighting helps users understand their selection.</p>
+            </article>
+            <article>
+                <span class="eyebrow">03 / CONTROL</span>
+                <h3>Fewer accidental clicks</h3>
+                <p>Repeated-click protection helps reduce unintended actions.</p>
+            </article>
+        </section>
+
+        <footer>
+            EasyClick — Making precision optional.
+        </footer>
+
+    </main>
+
+    <script src="demo.js"></script>
+</body>
+</html>

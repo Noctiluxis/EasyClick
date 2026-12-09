@@ -207,6 +207,27 @@ Use consistent message names between extension components:
 
 Keep message structures predictable and document their expected payloads and responses.
 
+The messaging contract is:
+
+```text
+GET_SETTINGS:
+Request: { type: 'GET_SETTINGS' }
+Success: { success: true, settings: EasyClickSettings }
+
+UPDATE_SETTINGS:
+Request: { type: 'UPDATE_SETTINGS', payload: { settings: Partial<EasyClickSettings> } }
+Success: { success: true, settings: EasyClickSettings }
+
+TOGGLE_ASSISTANCE:
+Request: { type: 'TOGGLE_ASSISTANCE', payload: { enabled: boolean } }
+Success: { success: true, settings: EasyClickSettings }
+
+Errors:
+{ success: false, error: { code: string, message: string } }
+```
+
+Successful responses must always return the complete current settings object. Partial updates must preserve unspecified settings.
+
 Avoid unnecessary direct dependencies between components.
 
 ## 9. Engineering Principles

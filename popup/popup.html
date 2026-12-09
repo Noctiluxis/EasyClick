@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyClick</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">E</div>
+        <div class="branding">
+            <h1>EasyClick</h1>
+            <p>Every click counts.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="status-card">
+            <div>
+                <h2>Click assistance</h2>
+                <p id="statusText" role="status">EasyClick is active</p>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" id="enabled"
+                       aria-label="Enable click assistance" checked>
+                <span class="toggle"></span>
+            </label>
+        </section>
+
+        <section class="settings">
+            <div class="section-heading">
+                <label for="sensitivity">Assistance strength</label>
+                <output id="sensitivityValue"
+                        for="sensitivity">50%</output>
+            </div>
+
+            <p class="description">
+                Adjust how much help you receive when clicking.
+            </p>
+
+            <input type="range" id="sensitivity"
+                   min="0" max="100" value="50" step="5">
+
+            <div class="range-labels">
+                <span>Low</span>
+                <span>High</span>
+            </div>
+
+            <div class="preview">
+                <div class="target-area" id="targetArea">
+                    <span class="target">×</span>
+                </div>
+                <p>Click assistance preview</p>
+            </div>
+
+            <div class="setting-row">
+                <div>
+                    <h3>Highlight targets</h3>
+                    <p>See which element you are about to click.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="highlightTargets"
+                           aria-label="Highlight targets" checked>
+                    <span class="toggle"></span>
+                </label>
+            </div>
+
+            <div class="setting-row">
+                <div>
+                    <h3>Prevent repeated clicks</h3>
+                    <p>Reduce accidental repeated selections.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="preventRepeatedClicks"
+                           aria-label="Prevent repeated clicks" checked>
+                    <span class="toggle"></span>
+                </label>
+            </div>
+        </section>
+
+        <a href="../options/options.html" class="settings-button">
+            Advanced settings
+        </a>
+        <p id="feedback" role="status" aria-live="polite"></p>
+    </main>
+
+    <footer>
+        EasyClick &middot; Version 1.0
+    </footer>
+
+    <script src="popup.js"></script>
+</body>
+</html>
