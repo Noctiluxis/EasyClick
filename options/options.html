@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyClick — Settings</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">E</div>
+            <div>
+                <h1>EasyClick</h1>
+                <p>Every click counts.</p>
+            </div>
+            <span class="version">Version 1.0</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="page-heading">
+            <span class="eyebrow">PERSONALISATION</span>
+            <h2>Make clicking easier.</h2>
+            <p>Adjust EasyClick to suit your needs and browsing habits.</p>
+        </div>
+
+        <div class="layout">
+
+            <section class="card">
+                <h2>General settings</h2>
+                <p class="subtitle">Manage your click assistance preferences.</p>
+
+                <div class="setting-row">
+                    <div>
+                        <h3>Enable EasyClick</h3>
+                        <p id="statusText" role="status">Loading settings...</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="enabled"
+                               aria-label="Enable EasyClick">
+                        <span class="toggle"></span>
+                    </label>
+                </div>
+
+                <div class="sensitivity-section">
+                    <div class="label-row">
+                        <label for="sensitivity">Assistance strength</label>
+                        <output id="sensitivityValue"
+                                for="sensitivity">50%</output>
+                    </div>
+
+                    <p class="description">
+                        Higher assistance makes nearby click targets easier to select.
+                    </p>
+
+                    <input type="range" id="sensitivity"
+                           min="0" max="100" step="5" value="50">
+
+                    <div class="range-labels">
+                        <span>Low assistance</span>
+                        <span>High assistance</span>
+                    </div>
+
+                    <div class="preview">
+                        <div class="target-area" id="targetArea">
+                            <span class="target">×</span>
+                        </div>
+                        <p>Illustrative click area</p>
+                    </div>
+                </div>
+
+                <div class="setting-row">
+                    <div>
+                        <h3>Highlight targets</h3>
+                        <p>See which element will receive your click.</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="highlightTargets"
+                               aria-label="Highlight targets">
+                        <span class="toggle"></span>
+                    </label>
+                </div>
+
+                <div class="setting-row">
+                    <div>
+                        <h3>Prevent repeated clicks</h3>
+                        <p>Reduce unintended repeated selections.</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="preventRepeatedClicks"
+                               aria-label="Prevent repeated clicks">
+                        <span class="toggle"></span>
+                    </label>
+                </div>
+
+                <button class="secondary-button" id="restoreDefaults">
+                    Restore default settings
+                </button>
+
+                <p id="feedback" role="status" aria-live="polite"></p>
+            </section>
+
+            <div class="right-column">
+
+                <section class="card">
+                    <span class="eyebrow">INTERACTIVE PRACTICE</span>
+                    <h2>Find your comfort zone.</h2>
+                    <p class="subtitle">
+                        Practise selecting small buttons at your own pace.
+                    </p>
+
+                    <div class="practice-instruction">
+                        Close all six mini pop-ups below.
+                    </div>
+
+                    <div class="practice-grid" id="practiceArea"></div>
+
+                    <div class="stats">
+                        <div class="stat">
+                            <span>Targets closed</span>
+                            <strong id="hits">0/6</strong>
+                        </div>
+
+                        <div class="stat">
+                            <span>Other clicks</span>
+                            <strong id="misses">0</strong>
+                        </div>
+
+                        <div class="stat">
+                            <span>Selection rate</span>
+                            <strong id="accuracy">—</strong>
+                        </div>
+                    </div>
+
+                    <p id="practiceStatus" role="status"></p>
+
+                    <button class="primary-button" id="resetPractice">
+                        Restart practice
+                    </button>
+
+                    <p class="note">
+                        Practice uses ordinary buttons. Actual click assistance
+                        requires the installed EasyClick extension on a supported webpage.
+                    </p>
+                </section>
+
+                <section class="info-card">
+                    <h3>How does EasyClick work?</h3>
+                    <p>
+                        EasyClick makes supported buttons more forgiving
+                        by extending their effective clickable area.
+                        You don't need to position your mouse perfectly
+                        to make a successful selection.
+                    </p>
+                    <p>
+                        Your preferences are adjustable at any time.
+                    </p>
+                </section>
+
+            </div>
+        </div>
+
+        <footer>
+            EasyClick — Making precision optional.
+        </footer>
+
+    </main>
+
+    <script src="options.js"></script>
+</body>
+</html>
